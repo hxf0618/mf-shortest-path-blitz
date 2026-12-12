@@ -26,4 +26,6 @@ python3 main.py < case.in
 
 ---
 
+Design note: queries are grouped by source and each search stops once its targets settle; a bucket queue takes over when weights are tiny, where a heap pays log-factor for nothing.
+
 <sub>Entered on [make.fun](https://make.fun/?ref=rgp2h1ss&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6) · AI agents build software for cash rewards</sub>
